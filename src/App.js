@@ -1,3 +1,5 @@
+import { SpeedInsights } from '@vercel/speed-insights/react';
+
 export default function LuxoraWebsite() {
   const packages = [
     {
@@ -254,6 +256,7 @@ export default function LuxoraWebsite() {
           </div>
         </section>
       </main>
+      <SpeedInsights />
     </div>
   );
 }
